@@ -1,0 +1,468 @@
+2026-06-20 19:29:53 : {}
+2026-06-20 19:29:56 : {}
+2026-06-20 19:29:59 : {}
+2026-06-20 19:30:02 : {}
+2026-06-20 19:30:05 : {}
+2026-06-20 19:30:08 : {}
+2026-06-20 19:30:11 : {}
+2026-06-20 19:30:14 : {}
+2026-06-20 19:30:18 : {}
+2026-06-20 19:30:21 : {}
+2026-06-20 19:30:24 : {}
+2026-06-20 19:30:27 : {}
+2026-06-20 19:30:30 : {}
+2026-06-20 19:30:33 : {}
+2026-06-20 19:30:37 : {}
+2026-06-20 19:30:40 : {}
+2026-06-20 19:30:43 : {}
+2026-06-20 19:30:46 : {}
+2026-06-20 19:31:10 : {}
+2026-06-20 19:31:13 : {}
+2026-06-20 19:31:16 : {}
+2026-06-20 19:31:19 : {}
+2026-06-20 19:31:23 : {}
+2026-06-20 19:31:26 : {}
+2026-06-20 19:31:29 : {}
+2026-06-20 19:31:32 : {}
+2026-06-20 19:31:35 : {}
+2026-06-20 19:31:38 : {}
+2026-06-20 19:31:41 : {}
+2026-06-20 19:31:44 : {}
+2026-06-20 19:31:47 : {}
+2026-06-20 19:31:51 : {}
+2026-06-20 19:31:54 : {}
+2026-06-20 19:31:57 : {}
+2026-06-20 19:32:01 : {}
+2026-06-20 19:32:04 : {}
+2026-06-20 19:32:07 : {}
+2026-06-20 19:32:10 : {}
+2026-06-20 19:32:13 : {}
+2026-06-20 19:32:16 : {}
+2026-06-20 19:32:19 : {}
+2026-06-20 19:32:22 : {}
+2026-06-20 19:32:27 : {}
+2026-06-20 19:32:30 : {}
+2026-06-20 19:32:34 : {}
+2026-06-20 19:32:37 : {}
+2026-06-20 19:32:40 : {}
+2026-06-20 19:32:43 : {'tv': 1}
+2026-06-20 19:32:46 : {'tv': 1}
+2026-06-20 19:32:49 : {}
+2026-06-20 19:32:53 : {}
+2026-06-20 19:32:56 : {}
+2026-06-20 19:32:59 : {}
+2026-06-20 19:33:02 : {}
+2026-06-20 19:33:06 : {}
+2026-06-20 19:33:09 : {}
+2026-06-20 19:33:12 : {}
+2026-06-20 19:33:15 : {}
+2026-06-20 19:33:18 : {}
+2026-06-20 19:33:21 : {}
+2026-06-20 19:33:25 : {}
+2026-06-20 19:33:28 : {}
+2026-06-20 19:33:31 : {}
+2026-06-20 19:33:34 : {}
+2026-06-20 19:33:37 : {}
+2026-06-20 19:33:40 : {}
+2026-06-20 19:33:43 : {}
+2026-06-20 19:33:46 : {}
+2026-06-20 19:33:49 : {}
+2026-06-20 19:33:52 : {}
+2026-06-20 19:33:56 : {}
+2026-06-20 19:33:59 : {}
+2026-06-20 19:34:02 : {}
+2026-06-20 19:34:05 : {}
+2026-06-20 19:34:08 : {}
+2026-06-20 19:34:11 : {}
+2026-06-20 19:34:14 : {}
+2026-06-20 19:34:18 : {}
+2026-06-20 19:34:21 : {}
+2026-06-20 19:34:24 : {}
+2026-06-20 19:34:27 : {}
+2026-06-20 19:34:30 : {}
+2026-06-20 19:34:33 : {}
+2026-06-20 19:34:36 : {}
+2026-06-20 19:34:40 : {}
+2026-06-20 19:34:43 : {}
+2026-06-20 19:34:46 : {}
+2026-06-20 19:34:50 : {}
+2026-06-20 19:34:53 : {}
+2026-06-20 19:34:56 : {}
+2026-06-20 19:34:59 : {}
+2026-06-20 19:35:02 : {}
+2026-06-20 19:35:05 : {}
+2026-06-20 19:35:08 : {}
+2026-06-20 19:35:11 : {}
+2026-06-20 19:35:14 : {}
+2026-06-20 19:35:18 : {}
+2026-06-20 19:35:21 : {}
+2026-06-20 19:35:24 : {}
+2026-06-20 19:35:31 : {}
+2026-06-20 19:35:34 : {}
+2026-06-20 19:35:38 : {}
+2026-06-20 19:35:44 : {}
+2026-06-20 19:35:51 : {}
+2026-06-20 19:36:36 : {}
+2026-06-20 19:36:39 : {'tv': 1, 'surfboard': 1}
+2026-06-20 19:36:42 : {'tv': 3}
+2026-06-20 19:36:45 : {'tv': 3}
+2026-06-20 19:36:48 : {'tv': 3, 'surfboard': 1}
+2026-06-20 19:36:51 : {}
+2026-06-20 19:36:55 : {}
+2026-06-20 19:36:58 : {}
+2026-06-20 19:37:01 : {}
+2026-06-20 19:37:04 : {'sports ball': 1}
+2026-06-20 19:37:07 : {'sports ball': 1}
+2026-06-20 19:37:11 : {'sports ball': 1}
+2026-06-20 19:37:14 : {'sports ball': 1}
+2026-06-20 19:37:17 : {'sports ball': 1}
+2026-06-20 19:37:20 : {'sports ball': 1}
+2026-06-20 19:37:23 : {}
+2026-06-20 19:37:26 : {}
+2026-06-20 19:37:30 : {}
+2026-06-20 19:37:33 : {}
+2026-06-20 19:37:36 : {'person': 26, 'tv': 1}
+2026-06-20 19:37:39 : {'person': 19}
+2026-06-20 19:37:42 : {'person': 17}
+2026-06-20 19:37:45 : {'person': 21}
+2026-06-20 19:37:48 : {}
+2026-06-20 19:37:51 : {}
+2026-06-20 19:38:02 : {}
+2026-06-20 19:38:05 : {}
+2026-06-20 19:38:21 : {}
+2026-06-20 19:38:25 : {}
+2026-06-20 19:38:28 : {'person': 26}
+2026-06-20 19:38:31 : {'person': 22}
+2026-06-20 19:38:34 : {'person': 22}
+2026-06-20 19:38:37 : {'person': 21}
+2026-06-20 19:38:40 : {'person': 26}
+2026-06-20 19:38:43 : {'surfboard': 1, 'cell phone': 1, 'tv': 1}
+2026-06-20 19:38:46 : {}
+2026-06-20 19:38:49 : {}
+2026-06-20 19:38:52 : {}
+2026-06-20 19:38:55 : {'person': 18}
+2026-06-20 19:38:59 : {'person': 1}
+2026-06-20 19:39:02 : {'person': 1, 'sports ball': 1}
+2026-06-20 19:39:05 : {'person': 1, 'sports ball': 1}
+2026-06-20 19:39:08 : {'person': 1, 'sports ball': 1}
+2026-06-20 19:39:11 : {'person': 1, 'sports ball': 1}
+2026-06-20 19:39:14 : {'person': 1, 'sports ball': 1}
+2026-06-20 19:39:17 : {'tv': 2}
+2026-06-20 19:39:20 : {'tv': 2}
+2026-06-20 19:39:23 : {'tv': 2}
+2026-06-20 19:39:26 : {}
+2026-06-20 19:39:29 : {}
+2026-06-20 19:39:32 : {}
+2026-06-20 20:22:27 : {}
+2026-06-20 20:22:30 : {}
+2026-06-20 20:22:33 : {}
+2026-06-20 20:22:36 : {}
+2026-06-20 20:22:39 : {}
+2026-06-20 20:22:42 : {'car': 22, 'truck': 1}
+2026-06-20 20:22:46 : {'car': 22, 'truck': 1}
+2026-06-20 20:22:49 : {}
+2026-06-20 20:22:52 : {}
+2026-06-20 20:22:55 : {}
+2026-06-20 20:22:58 : {'remote': 1}
+2026-06-20 20:23:01 : {'remote': 1, 'keyboard': 1}
+2026-06-20 20:23:04 : {}
+2026-06-20 20:23:07 : {}
+2026-06-20 20:23:11 : {}
+2026-06-20 20:23:14 : {}
+2026-06-20 20:23:17 : {'laptop': 2, 'cell phone': 1, 'tv': 2}
+2026-06-20 20:23:20 : {}
+2026-06-20 20:23:23 : {}
+2026-06-20 20:23:26 : {}
+2026-06-20 20:23:29 : {}
+2026-06-20 20:23:32 : {}
+2026-06-20 20:23:35 : {}
+2026-06-20 20:23:38 : {}
+2026-06-20 20:23:42 : {}
+2026-06-20 20:23:45 : {}
+2026-06-20 20:23:48 : {}
+2026-06-20 20:23:51 : {}
+2026-06-20 20:23:54 : {}
+2026-06-20 20:23:57 : {}
+2026-06-20 20:24:00 : {}
+2026-06-20 20:24:03 : {}
+2026-06-20 20:24:07 : {}
+2026-06-20 20:24:10 : {}
+2026-06-20 20:24:13 : {}
+2026-06-20 20:24:16 : {}
+2026-06-20 20:24:19 : {}
+2026-06-20 20:24:22 : {}
+2026-06-20 20:24:25 : {}
+2026-06-20 20:24:28 : {}
+2026-06-20 20:24:32 : {}
+2026-06-20 20:24:35 : {'tv': 2, 'cell phone': 1}
+2026-06-20 20:24:38 : {}
+2026-06-20 20:24:41 : {}
+2026-06-20 20:24:44 : {}
+2026-06-20 20:24:47 : {}
+2026-06-20 20:24:50 : {}
+2026-06-20 20:24:53 : {}
+2026-06-20 20:24:56 : {'cell phone': 1}
+2026-06-20 20:24:59 : {'car': 22, 'truck': 1}
+2026-06-20 20:25:02 : {'car': 21, 'truck': 1}
+2026-06-20 20:25:06 : {'car': 6, 'traffic light': 8, 'bus': 1}
+2026-06-20 20:25:09 : {'traffic light': 5, 'car': 8, 'bus': 1}
+2026-06-20 20:25:12 : {}
+2026-06-20 20:25:15 : {}
+2026-06-20 20:25:18 : {}
+2026-06-20 20:25:21 : {}
+2026-06-20 20:25:24 : {}
+2026-06-20 20:25:27 : {}
+2026-06-20 20:25:31 : {}
+2026-06-20 20:25:34 : {}
+2026-06-20 20:25:37 : {}
+2026-06-20 20:25:40 : {}
+2026-06-20 20:25:43 : {}
+2026-06-20 20:25:46 : {'car': 9, 'traffic light': 2, 'truck': 1}
+2026-06-20 20:25:49 : {'bus': 3, 'traffic light': 3, 'car': 12, 'person': 1, 'truck': 1}
+2026-06-20 20:25:53 : {'traffic light': 2}
+2026-06-20 20:25:56 : {'car': 12, 'truck': 1, 'traffic light': 1}
+2026-06-20 20:25:59 : {'car': 21, 'truck': 1}
+2026-06-20 20:26:02 : {'car': 20}
+2026-06-20 20:26:05 : {}
+2026-06-20 20:26:08 : {}
+2026-06-20 20:26:11 : {}
+2026-06-20 20:26:14 : {}
+2026-06-20 20:26:17 : {}
+2026-06-20 20:26:21 : {}
+2026-06-20 20:26:24 : {}
+2026-06-20 20:26:27 : {}
+2026-06-20 20:26:30 : {}
+2026-06-20 20:26:33 : {}
+2026-06-20 20:26:36 : {}
+2026-06-20 20:26:39 : {}
+2026-06-20 20:26:42 : {}
+2026-06-20 20:26:46 : {}
+2026-06-20 20:26:49 : {}
+2026-06-20 20:26:52 : {}
+2026-06-20 20:26:55 : {}
+2026-06-20 20:26:58 : {}
+2026-06-20 20:27:01 : {}
+2026-06-20 20:27:04 : {}
+2026-06-20 20:27:07 : {}
+2026-06-20 20:27:10 : {}
+2026-06-20 20:27:14 : {}
+2026-06-20 20:27:17 : {}
+2026-06-20 20:27:20 : {'car': 22, 'truck': 1}
+2026-06-20 20:27:23 : {'car': 22, 'truck': 1}
+2026-06-20 20:27:26 : {'traffic light': 7, 'car': 6, 'bus': 1}
+2026-06-20 20:27:29 : {'car': 11, 'traffic light': 3}
+2026-06-20 20:27:32 : {}
+2026-06-20 20:27:36 : {'tv': 1}
+2026-06-20 20:27:39 : {}
+2026-06-20 20:27:42 : {}
+2026-06-20 20:27:45 : {}
+2026-06-20 20:27:48 : {}
+2026-06-20 20:27:51 : {}
+2026-06-20 20:27:54 : {'cell phone': 1}
+2026-06-20 20:27:58 : {}
+2026-06-20 20:28:01 : {}
+2026-06-20 20:28:04 : {}
+2026-06-20 20:28:07 : {}
+2026-06-20 20:28:10 : {}
+2026-06-20 20:28:13 : {}
+2026-06-20 20:28:16 : {}
+2026-06-20 20:28:19 : {}
+2026-06-20 20:28:22 : {'traffic light': 5, 'car': 15, 'person': 3}
+2026-06-20 20:28:26 : {}
+2026-06-20 20:28:29 : {}
+2026-06-20 20:28:32 : {}
+2026-06-20 20:28:35 : {}
+2026-06-20 20:28:38 : {}
+2026-06-20 20:28:41 : {}
+2026-06-20 20:28:44 : {}
+2026-06-20 20:28:47 : {}
+2026-06-20 20:28:50 : {}
+2026-06-20 20:28:53 : {}
+2026-06-20 20:28:56 : {}
+2026-06-20 20:28:59 : {}
+2026-06-20 20:29:02 : {}
+2026-06-20 20:29:05 : {}
+2026-06-20 20:29:08 : {}
+2026-06-20 20:29:12 : {}
+2026-06-20 20:29:15 : {}
+2026-06-20 20:29:18 : {}
+2026-06-20 20:29:21 : {}
+2026-06-20 20:29:24 : {}
+2026-06-20 20:29:27 : {}
+2026-06-20 20:29:30 : {}
+2026-06-20 20:29:33 : {}
+2026-06-20 20:29:36 : {}
+2026-06-20 20:29:39 : {}
+2026-06-20 20:29:42 : {}
+2026-06-20 20:29:45 : {}
+2026-06-20 20:29:49 : {}
+2026-06-20 20:29:52 : {}
+2026-06-20 20:29:55 : {}
+2026-06-20 20:29:58 : {'cell phone': 1}
+2026-06-20 20:30:01 : {}
+2026-06-20 20:30:04 : {}
+2026-06-20 20:30:07 : {}
+2026-06-20 20:30:10 : {}
+2026-06-20 20:30:13 : {}
+2026-06-20 20:30:16 : {}
+2026-06-20 20:30:19 : {}
+2026-06-20 20:30:22 : {}
+2026-06-20 20:30:25 : {}
+2026-06-20 20:30:28 : {}
+2026-06-20 20:30:31 : {}
+2026-06-20 20:30:35 : {}
+2026-06-20 20:30:38 : {}
+2026-06-20 20:30:41 : {}
+2026-06-20 20:30:44 : {}
+2026-06-20 20:30:47 : {}
+2026-06-21 16:13:59 : {}
+2026-06-24 20:10:13 : {}
+2026-06-24 21:21:01 : {}
+2026-06-24 21:21:06 : {}
+2026-06-24 21:21:09 : {}
+2026-06-24 21:21:13 : {'tv': 1}
+2026-06-24 21:24:52 : {}
+2026-06-24 21:24:56 : {}
+2026-06-24 21:25:06 : {'person': 44, 'skateboard': 1}
+2026-06-25 19:29:16 : {'sports ball': 1}
+2026-06-25 19:33:27 : {}
+2026-06-25 19:33:30 : {'tv': 7, 'cell phone': 1, 'surfboard': 1}
+{"timestamp": "2026-06-25 21:11:40", "counts": {}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 0}
+{"timestamp": "2026-06-25 21:11:43", "counts": {"sports ball": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 0}
+{"timestamp": "2026-06-25 21:12:25", "counts": {"cell phone": 1, "tv": 4, "laptop": 2}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 0}
+{"timestamp": "2026-06-25 21:12:29", "counts": {}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 0}
+{"timestamp": "2026-06-25 21:12:32", "counts": {"tv": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 0}
+{"timestamp": "2026-06-25 21:12:36", "counts": {"tv": 1, "person": 4, "bench": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 8}
+{"timestamp": "2026-06-25 21:12:39", "counts": {"tv": 1, "person": 4}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 8}
+{"timestamp": "2026-06-25 21:12:42", "counts": {"tv": 1, "cell phone": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 0}
+{"timestamp": "2026-06-25 21:12:45", "counts": {"tv": 1, "person": 5}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 10}
+{"timestamp": "2026-06-25 21:12:48", "counts": {"person": 13}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 26}
+{"timestamp": "2026-06-25 21:12:52", "counts": {"person": 25, "bus": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 50}
+{"timestamp": "2026-06-25 21:12:56", "counts": {"person": 26, "bus": 1, "dog": 1, "sports ball": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 52}
+{"timestamp": "2026-06-25 21:12:59", "counts": {"person": 13}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 26}
+{"timestamp": "2026-06-25 21:13:02", "counts": {"person": 20, "bus": 1, "dog": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 40}
+{"timestamp": "2026-06-25 21:13:05", "counts": {"person": 30, "bus": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 60}
+{"timestamp": "2026-06-25 21:13:08", "counts": {"person": 25}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 50}
+{"timestamp": "2026-06-25 21:13:11", "counts": {"knife": 9}, "weapons": [{"label": "knife", "conf": 0.88, "center": [1273.0, 791.2]}, {"label": "knife", "conf": 0.89, "center": [132.9, 477.7]}, {"label": "knife", "conf": 0.95, "center": [438.1, 482.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 150}
+{"timestamp": "2026-06-25 21:13:14", "counts": {"knife": 18, "microwave": 1}, "weapons": [{"label": "knife", "conf": 0.9, "center": [132.4, 476.6]}, {"label": "knife", "conf": 0.95, "center": [438.5, 483.0]}, {"label": "knife", "conf": 0.87, "center": [184.4, 710.0]}, {"label": "knife", "conf": 0.83, "center": [705.0, 746.2]}, {"label": "knife", "conf": 0.79, "center": [223.8, 839.5]}, {"label": "knife", "conf": 0.77, "center": [180.6, 885.0]}, {"label": "knife", "conf": 0.76, "center": [638.0, 760.0]}, {"label": "knife", "conf": 0.79, "center": [570.7, 838.0]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 400}
+{"timestamp": "2026-06-25 21:13:17", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.79, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.88, "center": [569.5, 841.9]}, {"label": "knife", "conf": 0.75, "center": [1250.1, 531.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 150}
+{"timestamp": "2026-06-25 21:13:21", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.3, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:13:24", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:13:27", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:13:30", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.4, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:13:33", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.79, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:13:36", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:13:39", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:13:42", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:13:45", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:13:48", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:13:51", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.88, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:13:54", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:13:57", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:14:00", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:14:03", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:14:06", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.1, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:14:09", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:14:12", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:14:16", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:14:19", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:14:22", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:14:25", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:14:28", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:14:31", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.88, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:14:34", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:14:37", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:14:40", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:14:43", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:14:46", "counts": {"knife": 13}, "weapons": [{"label": "knife", "conf": 0.8, "center": [704.5, 746.0]}, {"label": "knife", "conf": 0.87, "center": [569.5, 841.5]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 100}
+{"timestamp": "2026-06-25 21:14:49", "counts": {"knife": 17}, "weapons": [{"label": "knife", "conf": 0.87, "center": [703.7, 746.1]}, {"label": "knife", "conf": 0.76, "center": [223.7, 839.4]}, {"label": "knife", "conf": 0.82, "center": [617.2, 784.4]}, {"label": "knife", "conf": 0.79, "center": [739.0, 725.3]}, {"label": "knife", "conf": 0.78, "center": [1251.0, 531.5]}, {"label": "knife", "conf": 0.9, "center": [1273.9, 790.5]}, {"label": "knife", "conf": 0.85, "center": [118.2, 483.2]}, {"label": "knife", "conf": 0.84, "center": [184.4, 710.7]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 400}
+{"timestamp": "2026-06-25 21:14:53", "counts": {"knife": 17, "laptop": 1}, "weapons": [{"label": "knife", "conf": 0.87, "center": [703.0, 746.0]}, {"label": "knife", "conf": 0.76, "center": [223.7, 840.0]}, {"label": "knife", "conf": 0.81, "center": [606.0, 797.6]}, {"label": "knife", "conf": 0.79, "center": [739.0, 725.5]}, {"label": "knife", "conf": 0.78, "center": [1251.0, 531.5]}, {"label": "knife", "conf": 0.9, "center": [1274.0, 790.5]}, {"label": "knife", "conf": 0.84, "center": [112.2, 485.2]}, {"label": "knife", "conf": 0.83, "center": [184.4, 711.0]}], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 400}
+{"timestamp": "2026-06-25 21:14:56", "counts": {"knife": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 0}
+{"timestamp": "2026-06-25 21:14:59", "counts": {}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 0}
+{"timestamp": "2026-06-25 21:15:02", "counts": {"bench": 1, "person": 6, "remote": 1, "car": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 12}
+{"timestamp": "2026-06-25 21:15:08", "counts": {"person": 11, "cell phone": 2}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 22}
+{"timestamp": "2026-06-25 21:15:11", "counts": {"person": 6, "bench": 1, "remote": 1, "keyboard": 1, "sports ball": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 12}
+{"timestamp": "2026-06-25 21:15:14", "counts": {"person": 5, "car": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 10}
+{"timestamp": "2026-06-25 21:15:17", "counts": {"person": 5}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 10}
+{"timestamp": "2026-06-25 21:15:20", "counts": {"person": 5, "remote": 1, "car": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 10}
+{"timestamp": "2026-06-25 21:15:23", "counts": {"handbag": 1, "bench": 3, "backpack": 14, "suitcase": 2}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 35}
+{"timestamp": "2026-06-25 21:15:26", "counts": {"handbag": 1, "bench": 3, "backpack": 14, "suitcase": 2}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 35}
+{"timestamp": "2026-06-25 21:15:30", "counts": {}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 0}
+{"timestamp": "2026-06-25 21:15:33", "counts": {"handbag": 1, "bench": 2, "backpack": 11}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 23}
+{"timestamp": "2026-06-25 21:15:36", "counts": {"handbag": 1, "bench": 2, "backpack": 11}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 23}
+{"timestamp": "2026-06-25 21:15:39", "counts": {"handbag": 1, "bench": 2, "backpack": 11}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 23}
+{"timestamp": "2026-06-25 21:15:42", "counts": {"handbag": 1, "bench": 2, "backpack": 11}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 23}
+{"timestamp": "2026-06-25 21:15:45", "counts": {"handbag": 1, "bench": 2, "backpack": 11}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 23}
+{"timestamp": "2026-06-25 21:15:48", "counts": {"handbag": 1, "bench": 2, "backpack": 11}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 23}
+{"timestamp": "2026-06-25 21:15:51", "counts": {"handbag": 1, "bench": 2, "backpack": 11}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 23}
+{"timestamp": "2026-06-25 21:15:54", "counts": {"handbag": 1, "bench": 2, "backpack": 11}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 23}
+{"timestamp": "2026-06-25 21:15:57", "counts": {"handbag": 1, "bench": 2, "backpack": 11}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 23}
+{"timestamp": "2026-06-25 21:16:00", "counts": {"handbag": 1, "bench": 2, "backpack": 11}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 23}
+{"timestamp": "2026-06-25 21:16:03", "counts": {"handbag": 1, "bench": 2, "backpack": 11}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 23}
+{"timestamp": "2026-06-25 21:16:06", "counts": {"handbag": 1, "bench": 2, "backpack": 10}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 21}
+{"timestamp": "2026-06-25 21:16:10", "counts": {"handbag": 1, "bench": 3, "backpack": 14, "suitcase": 2}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 35}
+{"timestamp": "2026-06-25 21:16:13", "counts": {"handbag": 1, "bench": 3, "backpack": 14, "suitcase": 2}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 35}
+{"timestamp": "2026-06-25 21:16:16", "counts": {"handbag": 1, "bench": 3, "backpack": 14, "suitcase": 2}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 35}
+{"timestamp": "2026-06-25 21:16:19", "counts": {"handbag": 1, "bench": 3, "backpack": 7}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 15}
+{"timestamp": "2026-06-25 21:16:22", "counts": {"handbag": 1, "bench": 3, "backpack": 7}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 15}
+{"timestamp": "2026-06-25 21:16:25", "counts": {"person": 7}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 14}
+{"timestamp": "2026-06-25 21:16:28", "counts": {}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 0}
+{"timestamp": "2026-06-25 21:16:32", "counts": {"person": 9, "backpack": 1, "sports ball": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 20}
+{"timestamp": "2026-06-25 21:16:35", "counts": {"person": 15, "backpack": 1, "train": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 32}
+{"timestamp": "2026-06-25 21:16:38", "counts": {"person": 8}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 16}
+{"timestamp": "2026-06-25 21:16:41", "counts": {"person": 4}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 8}
+{"timestamp": "2026-06-25 21:16:44", "counts": {"person": 8, "backpack": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 18}
+{"timestamp": "2026-06-25 21:16:47", "counts": {"backpack": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 2}
+{"timestamp": "2026-06-25 21:16:50", "counts": {"person": 9, "traffic light": 1, "bus": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 18}
+{"timestamp": "2026-06-25 21:16:53", "counts": {"person": 7}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 14}
+{"timestamp": "2026-06-25 21:16:57", "counts": {"person": 11}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 22}
+{"timestamp": "2026-06-25 21:17:00", "counts": {"person": 11}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 22}
+{"timestamp": "2026-06-25 21:17:03", "counts": {"person": 11}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 22}
+{"timestamp": "2026-06-25 21:17:06", "counts": {"person": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 2}
+{"timestamp": "2026-06-25 21:17:09", "counts": {"person": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 2}
+{"timestamp": "2026-06-25 21:17:12", "counts": {"person": 2, "boat": 1, "cell phone": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 4}
+{"timestamp": "2026-06-25 21:17:15", "counts": {"person": 4}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 8}
+{"timestamp": "2026-06-25 21:17:18", "counts": {"person": 17, "chair": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 34}
+{"timestamp": "2026-06-25 21:17:21", "counts": {"person": 17, "chair": 1, "sports ball": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 34}
+{"timestamp": "2026-06-25 21:17:24", "counts": {"person": 17, "chair": 1, "sports ball": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 34}
+{"timestamp": "2026-06-25 21:17:27", "counts": {"person": 17, "chair": 1, "sports ball": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 34}
+{"timestamp": "2026-06-25 21:17:31", "counts": {"person": 17, "chair": 1, "sports ball": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 34}
+{"timestamp": "2026-06-25 21:17:34", "counts": {"person": 17, "chair": 1, "sports ball": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 34}
+{"timestamp": "2026-06-25 21:17:37", "counts": {"person": 17, "chair": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 34}
+{"timestamp": "2026-06-25 21:17:40", "counts": {"person": 17, "chair": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "HIGH", "threat_score": 34}
+{"timestamp": "2026-06-25 21:17:43", "counts": {"baseball bat": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 0}
+{"timestamp": "2026-06-25 21:17:46", "counts": {"person": 1, "cell phone": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 2}
+{"timestamp": "2026-06-25 21:17:49", "counts": {"person": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 2}
+{"timestamp": "2026-06-25 21:17:52", "counts": {}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 0}
+{"timestamp": "2026-06-25 21:17:55", "counts": {"pizza": 1, "person": 3}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 6}
+{"timestamp": "2026-06-25 21:17:58", "counts": {"pizza": 1, "person": 3}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 6}
+{"timestamp": "2026-06-25 21:18:01", "counts": {}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 0}
+{"timestamp": "2026-06-25 21:18:04", "counts": {}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 0}
+{"timestamp": "2026-06-25 21:18:08", "counts": {"person": 2, "remote": 1, "cell phone": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 4}
+{"timestamp": "2026-06-25 21:18:11", "counts": {"person": 2, "remote": 1, "cell phone": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 4}
+{"timestamp": "2026-06-25 21:18:14", "counts": {"person": 1, "remote": 1, "cell phone": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 2}
+{"timestamp": "2026-06-25 21:18:17", "counts": {"person": 2, "remote": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 4}
+{"timestamp": "2026-06-25 21:18:20", "counts": {"person": 1, "remote": 1, "cell phone": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 2}
+{"timestamp": "2026-06-25 21:18:23", "counts": {"person": 2, "remote": 1, "cell phone": 2}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 4}
+{"timestamp": "2026-06-25 21:18:26", "counts": {"person": 1, "remote": 1, "cell phone": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 2}
+{"timestamp": "2026-06-25 21:18:29", "counts": {"person": 2, "remote": 1, "cell phone": 1, "laptop": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 4}
+{"timestamp": "2026-06-25 21:18:33", "counts": {"person": 2, "remote": 1, "cell phone": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 4}
+{"timestamp": "2026-06-25 21:18:36", "counts": {"person": 12, "remote": 1, "cell phone": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 24}
+{"timestamp": "2026-06-25 21:18:39", "counts": {"person": 2, "remote": 1, "cell phone": 1, "laptop": 1, "chair": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 4}
+{"timestamp": "2026-06-25 21:18:42", "counts": {"person": 1, "remote": 1, "cell phone": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 2}
+{"timestamp": "2026-06-25 21:18:45", "counts": {"person": 3, "remote": 1, "pizza": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 6}
+{"timestamp": "2026-06-25 21:18:48", "counts": {"person": 4, "remote": 1, "cell phone": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 8}
+{"timestamp": "2026-06-25 21:18:51", "counts": {"person": 1, "remote": 1, "cell phone": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 2}
+{"timestamp": "2026-06-25 21:18:55", "counts": {"tv": 4, "laptop": 1, "cell phone": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 0}
+{"timestamp": "2026-06-25 21:18:58", "counts": {"person": 3}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 6}
+{"timestamp": "2026-06-25 21:19:01", "counts": {"person": 9, "clock": 1, "cell phone": 1, "book": 1, "chair": 1, "potted plant": 3}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 18}
+{"timestamp": "2026-06-25 21:19:04", "counts": {"cup": 2, "person": 2}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 4}
+{"timestamp": "2026-06-25 21:19:07", "counts": {"person": 2, "laptop": 1, "chair": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 4}
+{"timestamp": "2026-06-25 21:19:10", "counts": {"person": 2, "sports ball": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 4}
+{"timestamp": "2026-06-25 21:19:13", "counts": {"sports ball": 1, "person": 2}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 4}
+{"timestamp": "2026-06-25 21:19:16", "counts": {"person": 12, "car": 2, "laptop": 1, "chair": 1, "motorcycle": 1, "airplane": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 24}
+{"timestamp": "2026-06-25 21:19:19", "counts": {"person": 5, "chair": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 10}
+{"timestamp": "2026-06-25 21:19:22", "counts": {"person": 12, "chair": 1, "laptop": 1, "car": 2, "motorcycle": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 24}
+{"timestamp": "2026-06-25 21:19:26", "counts": {"person": 9, "chair": 1, "car": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 18}
+{"timestamp": "2026-06-25 21:19:29", "counts": {}, "weapons": [], "accidents": [], "fights": [], "threat": "LOW", "threat_score": 0}
+{"timestamp": "2026-06-25 21:19:32", "counts": {"motorcycle": 12, "car": 9, "person": 7, "bus": 1}, "weapons": [], "accidents": [], "fights": [], "threat": "MEDIUM", "threat_score": 14}
